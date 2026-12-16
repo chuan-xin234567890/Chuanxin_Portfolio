@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#001514">
+  <meta name="description" content="Fu Chuanxin's portfolio: projects in data, machine learning and web development, technical skills, competitions, experience and leadership.">
+  <title>Fu Chuanxin | Portfolio</title>
+  <!-- Empty favicon: no custom logo in the browser tab. -->
+   
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar"><div class="nav-shell">
+    <a class="site-name" href="#introduction">Fu Chuanxin</a>
+    <nav class="section-nav" aria-label="Portfolio sections">
+      <a href="#introduction" aria-current="location">Introduction</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#competitions">Competitions</a><a href="#experience">Experience</a><a href="#beyond">Beyond academics</a><a href="#certificates">Certificates</a>
+    </nav>
+
+  </div></header>
+
+  <main id="main">
+    <section class="intro-section container" id="introduction" aria-labelledby="intro-title">
+      <div id="portrait" class="portrait reveal"></div>
+      <div class="intro-copy reveal"><p class="overline" id="intro-label"></p><h1 id="intro-title">Fu Chuanxin</h1><p class="intro-subtitle" id="intro-subtitle"></p><div id="intro-description" class="body-copy"></div><div class="intro-actions"><a class="button primary" href="#projects">View projects <span aria-hidden="true">↘</span></a><a class="button secondary" href="mailto:chuanxinswse@gmail.com">Contact me <span aria-hidden="true">↗</span></a></div></div>
+    </section>
+    <section class="section container" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading reveal"><span class="section-number">01</span><div><h2 id="projects-title">Projects</h2><p>Selected academic and personal work.</p></div></div><div id="project-grid" class="project-grid"></div>
+    </section>
+    <section class="section section-tinted" id="skills" aria-labelledby="skills-title"><div class="container">
+      <div class="section-heading reveal"><span class="section-number">02</span><div><h2 id="skills-title">Skills</h2><p>The tools I use and how I apply them.</p></div></div>
+      <div class="skills-layout reveal"><div class="skill-tabs" id="skill-tabs" role="tablist" aria-label="Skill categories"></div><div id="skill-panel" class="skill-panel" role="tabpanel" tabindex="0"></div></div>
+    </div></section>
+    <section class="section container" id="competitions" aria-labelledby="competitions-title">
+      <div class="section-heading reveal"><span class="section-number">03</span><div><h2 id="competitions-title">Competitions</h2><p>Analytics, visualisation and case challenges.</p></div></div>
+      <div class="competition-carousel reveal" aria-roledescription="carousel" aria-label="Competitions"><div class="carousel-bar"><div id="competition-buttons" class="competition-buttons" aria-label="Choose a competition"></div><div class="carousel-controls"><button id="competition-prev" class="arrow-button" aria-label="Previous competition">←</button><span id="competition-counter" class="counter" aria-live="polite"></span><button id="competition-next" class="arrow-button" aria-label="Next competition">→</button></div></div><div id="competition-stage" class="competition-stage" tabindex="0" aria-label="Competition details; use left and right arrows to switch"></div></div>
+    </section>
+    <section class="section section-ink" id="experience" aria-labelledby="experience-title"><div class="container">
+      <div class="section-heading reveal"><span class="section-number">04</span><div><h2 id="experience-title">Industry experience</h2><p>Applying analytics in a professional setting.</p></div></div><div id="experience-content" class="experience-layout reveal"></div>
+    </div></section>
+    <section class="section container" id="beyond" aria-labelledby="beyond-title">
+      <div class="section-heading reveal"><span class="section-number">05</span><div><h2 id="beyond-title">Beyond academics</h2><p>Leadership, service and student life.</p></div></div>
+      <article class="activity-block reveal" id="tpa-content"></article><article class="activity-block lead-block reveal" id="lead-content"></article><article class="activity-block reveal" id="club-content"></article>
+    </section>
+    <section class="section section-tinted" id="certificates" aria-labelledby="certificates-title"><div class="container">
+      <div class="section-heading reveal"><span class="section-number">06</span><div><h2 id="certificates-title">Certificates</h2><p>A selection of awards, appointments and learning.</p></div></div><div id="certificate-grid" class="certificate-grid reveal"></div><button id="certificate-toggle" class="button secondary" aria-expanded="false" aria-controls="certificate-grid">Show all certificates <span aria-hidden="true">＋</span></button>
+    </div></section>
+
+  </main>
+
+  <footer class="container footer"><div><strong>Fu Chuanxin</strong><a href="mailto:chuanxinswse@gmail.com">chuanxinswse@gmail.com</a></div><div><a href="https://github.com/chuan-xin234567890" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#introduction">Back to top ↑</a></div></footer>
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="project-dialog-title"><div class="dialog-top"><span>Project details</span><button data-close aria-label="Close project details">×</button></div><div id="project-dialog-content" class="dialog-content"></div></dialog>
+  <dialog id="image-dialog" class="image-dialog" aria-labelledby="image-caption"><div class="viewer-top"><p id="image-caption"></p><div><button id="viewer-fullscreen">Full screen ↗</button><button data-close aria-label="Close image">×</button></div></div><img id="viewer-image" alt=""><p id="viewer-status" class="viewer-status" role="status">Use Escape or Close to return.</p></dialog>
+  <noscript><p class="noscript-note">Enable JavaScript to see the editable portfolio content. Contact: chuanxinswse@gmail.com.</p></noscript>
+
+</body>
+
+</html>
